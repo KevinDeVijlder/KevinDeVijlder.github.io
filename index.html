@@ -141,24 +141,24 @@
             <div class="project-featured-content">
               <div>
                 <span class="pill-badge pill-badge-sm">Featured Open Source</span>
-                <h3>Threatmap</h3>
+                <h3>Envelop</h3>
                 <p class="project-lead">
-                  Real-time, hardware-accelerated 2D global cyber threat visualizer powered by live Open-Source Intelligence.
+                  Email forensics and threat inspector for triaging suspicious messages safely in one unified view.
                 </p>
                 <p class="project-body">
-                  Built for Security Operations Center (SOC) displays and threat monitoring. Threatmap ingests live OSINT feeds from <strong>abuse.ch Feodo Tracker</strong> and <strong>ThreatFox</strong>, geolocates active Botnet C2 servers and malware hosts, and streams real-time trajectory arcs over WebSockets.
+                  Built for security analysts and developers to inspect <strong>.eml</strong>, <strong>.msg</strong>, and raw RFC 5322 emails without rendering untrusted HTML. Envelop traces chronological SMTP relay hops, verifies <strong>SPF/DKIM/DMARC</strong> alignment, extracts defanged URLs and in-memory attachment hashes, and queries VirusTotal v3 directly.
                 </p>
                 <div class="project-tags">
-                  <span>Python</span>
-                  <span>FastAPI</span>
-                  <span>WebSockets</span>
-                  <span>D3.js</span>
-                  <span>HTML5 Canvas</span>
-                  <span>OSINT</span>
+                  <span>React</span>
+                  <span>Vite</span>
+                  <span>Material UI</span>
+                  <span>Node.js</span>
+                  <span>Express</span>
+                  <span>VirusTotal API</span>
                 </div>
               </div>
               <div class="project-cta-row">
-                <a class="button button-primary" href="https://github.com/KevinDeVijlder/Threatmap" target="_blank" rel="noreferrer">
+                <a class="button button-primary" href="https://github.com/KevinDeVijlder/Envelop" target="_blank" rel="noreferrer">
                   View on GitHub
                 </a>
               </div>
@@ -166,55 +166,58 @@
 
             <div class="project-metrics">
               <div class="metric-box">
-                <span class="metric-value">60 FPS</span>
-                <span class="metric-label">Hardware-accelerated HTML5 Canvas &amp; D3 vector rendering</span>
+                <span class="metric-value">SMTP Tracer</span>
+                <span class="metric-label">Chronological Received hop chain, TLS posture &amp; anomaly detection</span>
               </div>
               <div class="metric-box">
-                <span class="metric-value">Live OSINT</span>
-                <span class="metric-label">Real-time abuse.ch Feodo Tracker &amp; ThreatFox ingestion</span>
+                <span class="metric-value">Auth Alignment</span>
+                <span class="metric-label">SPF, DKIM &amp; DMARC verification with strict &amp; relaxed domain checks</span>
               </div>
               <div class="metric-box">
-                <span class="metric-value">Triage Pivots</span>
-                <span class="metric-label">Direct lookups for VirusTotal, Shodan, AbuseIPDB &amp; MITRE</span>
+                <span class="metric-value">Safe IOCs</span>
+                <span class="metric-label">Defanged URL unwrapping &amp; in-memory SHA-256 magic-byte checks</span>
               </div>
               <div class="metric-box">
-                <span class="metric-value">Instant Export</span>
-                <span class="metric-label">One-click IOC copy and captured session JSON / CSV export</span>
+                <span class="metric-value">VirusTotal v3</span>
+                <span class="metric-label">Single &amp; batch IOC scans across hashes, URLs, domains &amp; hop IPs</span>
               </div>
             </div>
           </article>
 
           <article class="project-card">
-            <span class="bento-label">Web Application</span>
-            <h3>MediaLedger</h3>
+            <span class="bento-label">Threat Intelligence</span>
+            <h3>Merid</h3>
             <p class="project-body">
-              A clean cataloging and collection management application built to organize, search, and track physical and digital media libraries.
+              A real-time 2D global cyber threat map for SOC displays that ingests live OSINT feeds, enriches events with MITRE ATT&amp;CK and CVEs, and streams ballistic attack arcs over WebSockets.
             </p>
             <div class="project-tags">
-              <span>JavaScript</span>
-              <span>HTML5 &amp; CSS3</span>
+              <span>Python</span>
+              <span>FastAPI</span>
+              <span>WebSockets</span>
+              <span>D3.js</span>
             </div>
             <div class="project-footer">
-              <a class="link-arrow" href="https://github.com/KevinDeVijlder/MediaLedger" target="_blank" rel="noreferrer">
+              <a class="link-arrow" href="https://github.com/KevinDeVijlder/Merid" target="_blank" rel="noreferrer">
                 View on GitHub →
               </a>
             </div>
           </article>
 
           <article class="project-card">
-            <span class="bento-label">Technical Writing</span>
-            <h3>Security Write-Ups &amp; Blog</h3>
+            <span class="bento-label">Web Application</span>
+            <h3>Krate</h3>
             <p class="project-body">
-              In-depth articles, certification guides (eWPT, eCPPT, CAP), and practical penetration testing walkthroughs for TryHackMe and CTF challenges.
+              A personal media ownership vault for organizing and tracking physical shelves and digital storefronts across movies, TV shows, videogames, books, and boardgames with poster and table views.
             </p>
             <div class="project-tags">
-              <span>Penetration Testing</span>
-              <span>TryHackMe</span>
-              <span>Medium</span>
+              <span>React</span>
+              <span>Vite</span>
+              <span>Express</span>
+              <span>SQLite</span>
             </div>
             <div class="project-footer">
-              <a class="link-arrow" href="https://medium.com/@kevin.de.vijlder" target="_blank" rel="noreferrer">
-                Read articles on Medium →
+              <a class="link-arrow" href="https://github.com/KevinDeVijlder/Krate" target="_blank" rel="noreferrer">
+                View on GitHub →
               </a>
             </div>
           </article>
