@@ -30,6 +30,7 @@
           <a href="#about">About</a>
           <a href="#projects">Projects</a>
           <a href="#timeline">Certifications</a>
+          <a href="#writing">Blog</a>
           <a href="#contact">Contact</a>
           <a href="/files/KevinDeVijlder_Pgp_key.txt" class="nav-cta">PGP Key</a>
           <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
@@ -357,6 +358,280 @@
         </div>
       </section>
 
+      <!-- Security Write-Ups & Blog Section (Editorial Dispatch + Archive Ledger) -->
+      <section id="writing" class="section container">
+        <div class="writing-header">
+          <div class="section-heading">
+            <p class="eyebrow">Medium Publication</p>
+            <h2>Security Write-Ups &amp; Blog</h2>
+          </div>
+
+          <div class="writing-filters" role="tablist" aria-label="Filter write-ups">
+            <button type="button" class="writing-filter is-active" role="tab" aria-selected="true" data-filter="all">
+              All <span class="writing-filter-count">9</span>
+            </button>
+            <button type="button" class="writing-filter" role="tab" aria-selected="false" data-filter="cert">
+              Cert Guides
+            </button>
+            <button type="button" class="writing-filter" role="tab" aria-selected="false" data-filter="ctf">
+              TryHackMe &amp; CTFs
+            </button>
+          </div>
+        </div>
+
+        <div class="writing-layout">
+          <!-- Left Column: Editorial Masthead & Featured Article -->
+          <aside class="writing-editorial">
+            <div class="writing-masthead">
+              <div class="writing-pub-badge">
+                <span class="writing-pub-mark" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                    <path d="M13.54 12a6.8 6.8 0 0 1-6.77 6.82A6.8 6.8 0 0 1 0 12a6.8 6.8 0 0 1 6.77-6.82A6.8 6.8 0 0 1 13.54 12zm7.42 0c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/>
+                  </svg>
+                </span>
+                <div>
+                  <p class="writing-pub-name">Medium Dispatch</p>
+                  <p class="writing-pub-handle">@kevin.de.vijlder</p>
+                </div>
+              </div>
+              <p class="writing-intro">
+                In-depth articles, certification guides, and practical penetration testing walkthroughs for TryHackMe and CTF challenges.
+              </p>
+            </div>
+
+            <div class="writing-featured">
+              <div class="writing-featured-meta">
+                <span class="writing-featured-tag">Featured Guide</span>
+                <span class="writing-dot" aria-hidden="true">•</span>
+                <span class="writing-featured-date">Jun 2023</span>
+              </div>
+              <h3>Passing the eWPT from eLearn Security</h3>
+              <p class="writing-featured-excerpt">
+                A practical breakdown of INE course materials, Burp Suite Academy labs, real-world web penetration testing methodology, and exam reporting lessons learned.
+              </p>
+              <div class="writing-featured-topics">
+                <span>eWPT</span>
+                <span>Burp Suite Academy</span>
+                <span>Web Pentesting</span>
+              </div>
+              <div class="writing-featured-actions">
+                <a
+                  class="button button-primary writing-cta"
+                  href="https://medium.com/@kevin.de.vijlder/passing-the-ewpt-from-elearn-security-a3defb33806c"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Read Article ↗
+                </a>
+                <a
+                  class="link-arrow"
+                  href="https://medium.com/@kevin.de.vijlder"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Follow on Medium →
+                </a>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Right Column: Open Hairline Publication Ledger -->
+          <div class="writing-ledger">
+            <div class="writing-ledger-head">
+              <span class="writing-ledger-title">Published Archive</span>
+              <span class="writing-ledger-status" id="writing-ledger-status">Showing 5 of 9 write-ups</span>
+            </div>
+
+            <div class="writing-list" id="writing-list">
+              <a
+                class="writing-item"
+                href="https://medium.com/@kevin.de.vijlder/passing-the-ewpt-from-elearn-security-a3defb33806c"
+                target="_blank"
+                rel="noreferrer"
+                data-category="cert"
+              >
+                <span class="writing-num">01</span>
+                <div class="writing-info">
+                  <h4>Passing the eWPT from eLearn Security</h4>
+                  <p>Exam strategy, INE &amp; Burp Suite Academy study resources, and professional pentest reporting tips.</p>
+                  <span class="writing-tools">eWPT · Web App Pentesting · Exam Prep</span>
+                </div>
+                <div class="writing-aside">
+                  <span class="writing-cat writing-cat-cert">Cert Guide</span>
+                  <span class="writing-date">Jun ’23 <span class="writing-arrow" aria-hidden="true">↗</span></span>
+                </div>
+              </a>
+
+              <a
+                class="writing-item"
+                href="https://medium.com/@kevin.de.vijlder/tryhackme-rootme-write-up-f9edc81e41a"
+                target="_blank"
+                rel="noreferrer"
+                data-category="ctf"
+              >
+                <span class="writing-num">02</span>
+                <div class="writing-info">
+                  <h4>TryHackMe: RootMe Write-up</h4>
+                  <p>Nmap and Gobuster web enumeration, PHP reverse shell upload bypass, and SUID Python root escalation.</p>
+                  <span class="writing-tools">Nmap · Gobuster · PHP · SUID Python</span>
+                </div>
+                <div class="writing-aside">
+                  <span class="writing-cat">TryHackMe</span>
+                  <span class="writing-date">Sep ’20 <span class="writing-arrow" aria-hidden="true">↗</span></span>
+                </div>
+              </a>
+
+              <a
+                class="writing-item"
+                href="https://medium.com/@kevin.de.vijlder/tryhackme-kiba-write-up-43a9d3734868"
+                target="_blank"
+                rel="noreferrer"
+                data-category="ctf"
+              >
+                <span class="writing-num">03</span>
+                <div class="writing-info">
+                  <h4>TryHackMe: Kiba Write-up</h4>
+                  <p>Identifying and exploiting a Kibana CVE for remote code execution and escalating via Linux capabilities.</p>
+                  <span class="writing-tools">Kibana CVE · RCE · Linux Capabilities</span>
+                </div>
+                <div class="writing-aside">
+                  <span class="writing-cat">TryHackMe</span>
+                  <span class="writing-date">Aug ’20 <span class="writing-arrow" aria-hidden="true">↗</span></span>
+                </div>
+              </a>
+
+              <a
+                class="writing-item"
+                href="https://medium.com/@kevin.de.vijlder/tryhackme-easy-peasy-write-up-b148ebed3c7e"
+                target="_blank"
+                rel="noreferrer"
+                data-category="ctf"
+              >
+                <span class="writing-num">04</span>
+                <div class="writing-info">
+                  <h4>TryHackMe: Easy Peasy Write-up</h4>
+                  <p>Hidden directory discovery, Steghide steganography extraction, and root escalation through a vulnerable cronjob.</p>
+                  <span class="writing-tools">Gobuster · Steghide · Cronjob PrivEsc</span>
+                </div>
+                <div class="writing-aside">
+                  <span class="writing-cat">TryHackMe</span>
+                  <span class="writing-date">Aug ’20 <span class="writing-arrow" aria-hidden="true">↗</span></span>
+                </div>
+              </a>
+
+              <a
+                class="writing-item"
+                href="https://medium.com/@kevin.de.vijlder/tryhackme-pokemon-room-write-up-a59c90b9c2dd"
+                target="_blank"
+                rel="noreferrer"
+                data-category="ctf"
+              >
+                <span class="writing-num">05</span>
+                <div class="writing-info">
+                  <h4>TryHackMe: Pokemon Room Write-up</h4>
+                  <p>Initial port scanning, hidden web hints for SSH access, and flag hunting across the target machine.</p>
+                  <span class="writing-tools">Nmap · SSH · Enumeration</span>
+                </div>
+                <div class="writing-aside">
+                  <span class="writing-cat">TryHackMe</span>
+                  <span class="writing-date">Aug ’20 <span class="writing-arrow" aria-hidden="true">↗</span></span>
+                </div>
+              </a>
+
+              <a
+                class="writing-item is-extra"
+                href="https://medium.com/@kevin.de.vijlder/tryhackme-wgel-ctf-write-up-cca84bb6940a"
+                target="_blank"
+                rel="noreferrer"
+                data-category="ctf"
+              >
+                <span class="writing-num">06</span>
+                <div class="writing-info">
+                  <h4>TryHackMe: Wgel CTF Write-up</h4>
+                  <p>Web source reconnaissance, exposed SSH private key recovery, and root flag exfiltration via sudo wget.</p>
+                  <span class="writing-tools">Gobuster · SSH Key · sudo wget</span>
+                </div>
+                <div class="writing-aside">
+                  <span class="writing-cat">TryHackMe</span>
+                  <span class="writing-date">Aug ’20 <span class="writing-arrow" aria-hidden="true">↗</span></span>
+                </div>
+              </a>
+
+              <a
+                class="writing-item is-extra"
+                href="https://medium.com/@kevin.de.vijlder/tryhackme-lian-yu-write-up-ec39a2608d3"
+                target="_blank"
+                rel="noreferrer"
+                data-category="ctf"
+              >
+                <span class="writing-num">07</span>
+                <div class="writing-info">
+                  <h4>TryHackMe: Lian Yu Write-up</h4>
+                  <p>Layered web fuzzing, credential pivoting from FTP to SSH, and Linux privilege escalation.</p>
+                  <span class="writing-tools">Nmap · Gobuster · FTP · PrivEsc</span>
+                </div>
+                <div class="writing-aside">
+                  <span class="writing-cat">TryHackMe</span>
+                  <span class="writing-date">Aug ’20 <span class="writing-arrow" aria-hidden="true">↗</span></span>
+                </div>
+              </a>
+
+              <a
+                class="writing-item is-extra"
+                href="https://medium.com/@kevin.de.vijlder/tryhackme-cowboyhacker-bounty-hacker-write-up-97048f0578fc"
+                target="_blank"
+                rel="noreferrer"
+                data-category="ctf"
+              >
+                <span class="writing-num">08</span>
+                <div class="writing-info">
+                  <h4>TryHackMe: Cowboyhacker (Bounty Hacker)</h4>
+                  <p>Anonymous FTP credential harvesting, SSH brute-forcing with Hydra, and GTFOBins sudo tar root escalation.</p>
+                  <span class="writing-tools">FTP · Hydra · SSH · sudo tar</span>
+                </div>
+                <div class="writing-aside">
+                  <span class="writing-cat">TryHackMe</span>
+                  <span class="writing-date">Aug ’20 <span class="writing-arrow" aria-hidden="true">↗</span></span>
+                </div>
+              </a>
+
+              <a
+                class="writing-item is-extra"
+                href="https://medium.com/@kevin.de.vijlder/tryhackme-brooklyn-nine-nine-room-write-up-both-ways-to-gain-access-f573166c04e8"
+                target="_blank"
+                rel="noreferrer"
+                data-category="ctf"
+              >
+                <span class="writing-num">09</span>
+                <div class="writing-info">
+                  <h4>TryHackMe: Brooklyn Nine Nine (Both Paths)</h4>
+                  <p>Dual-route walkthrough covering FTP/Hydra and Steghide entry with GTFOBins sudo less &amp; nano privilege escalation.</p>
+                  <span class="writing-tools">FTP · Hydra · Steghide · GTFOBins</span>
+                </div>
+                <div class="writing-aside">
+                  <span class="writing-cat">TryHackMe</span>
+                  <span class="writing-date">Jul ’20 <span class="writing-arrow" aria-hidden="true">↗</span></span>
+                </div>
+              </a>
+            </div>
+
+            <div class="writing-ledger-footer">
+              <button type="button" class="writing-expand-btn" id="writing-expand-btn" aria-expanded="false">
+                Show all 9 write-ups ↓
+              </button>
+              <a
+                class="link-arrow"
+                href="https://medium.com/@kevin.de.vijlder"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Browse full Medium profile →
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- Contact Section -->
       <section id="contact" class="section container">
         <div class="contact-card">
@@ -573,6 +848,66 @@
 
       document.getElementById('cert-prev').addEventListener('click', () => selectCert(currentCertIndex - 1));
       document.getElementById('cert-next').addEventListener('click', () => selectCert(currentCertIndex + 1));
+
+      // Writing Archive Filter & Expand Logic
+      const writingFilters = document.querySelectorAll('.writing-filter');
+      const writingItems = Array.from(document.querySelectorAll('.writing-item'));
+      const writingExpandBtn = document.getElementById('writing-expand-btn');
+      const writingStatusEl = document.getElementById('writing-ledger-status');
+      let activeWritingFilter = 'all';
+      let isWritingExpanded = false;
+
+      function updateWritingList() {
+        const matching = writingItems.filter((item) => {
+          const cat = item.dataset.category;
+          return activeWritingFilter === 'all' || cat === activeWritingFilter;
+        });
+
+        const limit = activeWritingFilter === 'all' && !isWritingExpanded ? 5 : matching.length;
+        let visibleCount = 0;
+
+        writingItems.forEach((item) => {
+          const isMatch = activeWritingFilter === 'all' || item.dataset.category === activeWritingFilter;
+          if (isMatch && visibleCount < limit) {
+            item.hidden = false;
+            visibleCount++;
+          } else {
+            item.hidden = true;
+          }
+        });
+
+        if (activeWritingFilter === 'all') {
+          writingStatusEl.textContent = `Showing ${visibleCount} of ${matching.length} write-ups`;
+          writingExpandBtn.hidden = false;
+          writingExpandBtn.setAttribute('aria-expanded', isWritingExpanded ? 'true' : 'false');
+          writingExpandBtn.textContent = isWritingExpanded
+            ? 'Show fewer write-ups ↑'
+            : `Show all ${matching.length} write-ups ↓`;
+        } else {
+          const label = matching.length === 1 ? 'article' : 'write-ups';
+          writingStatusEl.textContent = `Showing ${matching.length} ${label}`;
+          writingExpandBtn.hidden = true;
+        }
+      }
+
+      writingFilters.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeWritingFilter = btn.dataset.filter;
+          writingFilters.forEach((b) => {
+            const active = b === btn;
+            b.classList.toggle('is-active', active);
+            b.setAttribute('aria-selected', active ? 'true' : 'false');
+          });
+          updateWritingList();
+        });
+      });
+
+      writingExpandBtn.addEventListener('click', () => {
+        isWritingExpanded = !isWritingExpanded;
+        updateWritingList();
+      });
+
+      updateWritingList();
     </script>
   </body>
 </html>
